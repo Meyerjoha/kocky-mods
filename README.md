@@ -1,6 +1,6 @@
 # Kocky Mods für Ore Factory Squad
 
-Lade den **[Kocky Mod-Manager](https://github.com/Meyerjoha/kocky-mods/releases/latest)**, öffne ihn und klick auf „Alles installieren“, dann auf „Mit Mods spielen“. Neue Versionen holt er sich danach von hier.
+Lade den **[Kocky Mod-Manager](https://github.com/Meyerjoha/kocky-mods/raw/main/Kocky-Mod-Manager.exe)**, öffne ihn und klick auf „Alles installieren“, dann auf „Mit Mods spielen“. Neue Versionen holt er sich danach von hier.
 
 Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weitere Informationen“, dann „Trotzdem ausführen“.
 
