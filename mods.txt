@@ -1,10 +1,10 @@
-1	KockyCars	1.24.1	029dde4a22deb9dccb00109d86ddff5cc3e35b4157aab1d9031afe6e4e8d5e23	Cars	Autohaus, LKW, Anhänger, Bagger, Tuning
-2	KockyKran	1.4.3	709d10cec053f2ef685a4dacaef6d896c12f198649a8d5987f6279de4738289e	Hallenkran	Kran durch die ganze Halle, für Produktion und Lager
+1	KockyCars	1.24.2	daa71612722469640bc09b054542c53e8cf80a1dbb1d1a042ff92606d87f5696	Cars	Autohaus, LKW, Anhänger, Bagger, Tuning
+2	KockyKran	1.4.4	83f760d5865865671c07fbc473abacf0810b4bcb566312a369903f1c7201867a	Hallenkran	Kran durch die ganze Halle, für Produktion und Lager
 3	KockyBelts	1.11.1	d15125f19ec3c4f90e233f0445dc49cc9a1759d7f16979742a1b071119d20212	Bänder	Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren
-4	KockyDeko	1.19.0	dd5d880281413d922d9ce551643c59b9f9c777f81f9bc95de87eff53664ce9f3	Deko	Möbel, Chefbüro, Neon, Kaffeemaschine
-5	KockyWaende	1.0.0	4c89e350196907fc47a2aa30ba68c17472e78d004fff2ebe49de6d12ec4cf73d	Wände und Böden	Muster und Farben, innen und außen getrennt
-6	KockyRobots	1.0.1	6f6fdd08edb1009490963fce8f776007144a6ea52e04a912b4574e7692e6d5c8	Roboter	Saug-, Paletten- und Recycling-Roboter
+4	KockyDeko	1.19.1	655b7759b4b7a2176e97dc6a6f73201911d3fa7e0a283e9b35505696edbc3fa5	Deko	Möbel, Chefbüro, Neon, Kaffeemaschine
+5	KockyWaende	1.1.0	3328ee4db084277fd402f564439d89ffb40cd63ac424677fd05822bc6b92c53c	Wände und Böden	Muster und Farben, innen und außen getrennt
+6	KockyRobots	1.0.2	59c93aab3e99a62e72b83c71fec85a218767df652d357485e2e97d1c22f6cd88	Roboter	Saug-, Paletten- und Recycling-Roboter
 7	KockyLeitstand	1.0.3	3c3967d68793132399d981143b162c00988b5d9f5db0c83d4bb4ff85a2af8829	Leitstand	Ortung am Computer und Übersicht im Browser
-9	KockyHof	1.0.0	b251498f8b5f2262fbc522f6c0b5032dac78c5b05a1a3f21bb73dd556db16d0b	Pausenraum und Tor	Hütte für die Arbeiter und Einfahrt vor der Garage
+9	KockyHof	1.0.1	cfdaac0b86a01d7fa32a2b9cd26d7d2c95ae52c8c1147111f90dd665f514fa81	Pausenraum und Tor	Hütte für die Arbeiter und Einfahrt vor der Garage
 8	KockyAdmin	1.12.0	5a2063429230ac52a2ec71639c1476c4d28e9d64d0e3782230e8c7d5bb903074	Admin	F8-Menü, nur für den Host
 manager	1.0.3
