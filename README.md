@@ -1,2 +1,24 @@
-# kocky-mods
-Ein Modlauncher Für Ore Factory Squad
+# Kocky Mods für Ore Factory Squad
+
+Lade den **[Kocky Mod-Manager](https://github.com/Meyerjoha/kocky-mods/releases/latest)**, öffne ihn und klick auf „Alles installieren“, dann auf „Mit Mods spielen“. Neue Versionen holt er sich danach von hier.
+
+Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weitere Informationen“, dann „Trotzdem ausführen“.
+
+| Mod | Version | Was sie macht |
+|---|---|---|
+| Cars | 1.20.5 | Autohaus, LKW, Anhänger, Bagger, Tuning |
+| Hallenkran | 1.1.1 | Kran durch die ganze Halle, für Produktion und Lager |
+| Bänder | 1.11.0 | Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren |
+| Deko | 1.17.0 | Möbel, Chefbüro, Neon, Kaffeemaschine |
+| Wände und Böden | 1.0.0 | Muster und Farben, innen und außen getrennt |
+| Roboter | 1.0.0 | Saug-, Paletten- und Recycling-Roboter |
+| Leitstand | 1.0.3 | Ortung am Computer und Übersicht im Browser |
+| Admin | 1.11.2 | F8-Menü, nur für den Host |
+
+Vor jedem Start über den Manager werden die Spielstände gesichert.
+
+## Gut zu wissen
+- Fanprojekt, nicht von den Entwicklern des Spiels. Es sind keine Dateien des Spiels enthalten.
+- Der Code ist mit Hilfe von KI (Claude) entstanden.
+- Im Manager steckt der Mod-Lader [BepInEx](https://github.com/BepInEx/BepInEx) 6.0.0-be.785 (LGPL-2.1).
+- Hupen: zusätzliche Geräusche von Joseph SARDIN, [BigSoundBank.com](https://bigsoundbank.com).
