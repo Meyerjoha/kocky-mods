@@ -1,4 +1,4 @@
-1	KockyCars	1.26.0	26e0fbbd6d94b731450070040ff48736cd2fa8e4fbe55270a40d1840d87afba7	Cars	Autohaus, LKW, Anhänger, Bagger, Tuning
+1	KockyCars	1.26.1	0d1b9b0a6eda293d64ce185460292ff945e77af53ac1275a28863a26641aef37	Cars	Autohaus, LKW, Anhänger, Bagger, Tuning
 2	KockyKran	1.4.4	83f760d5865865671c07fbc473abacf0810b4bcb566312a369903f1c7201867a	Hallenkran	Kran durch die ganze Halle, für Produktion und Lager
 3	KockyBelts	1.11.1	d15125f19ec3c4f90e233f0445dc49cc9a1759d7f16979742a1b071119d20212	Bänder	Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren
 4	KockyDeko	1.19.1	655b7759b4b7a2176e97dc6a6f73201911d3fa7e0a283e9b35505696edbc3fa5	Deko	Möbel, Chefbüro, Neon, Kaffeemaschine
