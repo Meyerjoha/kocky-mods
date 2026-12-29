@@ -1,6 +1,6 @@
 1	KockyCars	1.28.1	419727b358a8af92d7b7e3837a793ae5c4247b0d118d6f6acde93acd8ce85169	Cars	Autohaus, LKW, Anhänger, Bagger, Tuning
 2	KockyKran	1.5.0	f4b552769c2140670489ac5f4bc2415fa8c39c391c085d7962efe642c138cc55	Hallenkran	Kran durch die ganze Halle, für Produktion und Lager
-3	KockyBelts	1.11.3	f6e2c27e9413c62043cdac22f0b4d4315268c110fb92b75485740048d23688fe	Bänder	Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren
+3	KockyBelts	1.11.4	56bccb7943ff909c7fc14be0e5e52740d82f61b26e88350cac6a726b53182373	Bänder	Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren
 4	KockyDeko	1.20.1	954f8dc6b110402385eba34fb711d06c2064a3437395263dc3abd9f63522c84e	Deko	Möbel, Chefbüro, Neon, Kaffeemaschine
 5	KockyWaende	1.1.0	3328ee4db084277fd402f564439d89ffb40cd63ac424677fd05822bc6b92c53c	Wände und Böden	Muster und Farben, innen und außen getrennt
 6	KockyRobots	1.0.5	f589000411cb9a346d00c25383463475495d0b3b1404860bc387102ce9560bbe	Roboter	Saug-, Paletten- und Recycling-Roboter
