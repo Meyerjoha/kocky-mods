@@ -6,7 +6,7 @@ Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weiter
 
 | Mod | Version | Was sie macht |
 |---|---|---|
-| Cars | 1.20.6 | Autohaus, LKW, Anhänger, Bagger, Tuning |
+| Cars | 1.20.7 | Autohaus, LKW, Anhänger, Bagger, Tuning |
 | Hallenkran | 1.1.2 | Kran durch die ganze Halle, für Produktion und Lager |
 | Bänder | 1.11.1 | Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren |
 | Deko | 1.18.0 | Möbel, Chefbüro, Neon, Kaffeemaschine |
