@@ -7,3 +7,4 @@
 7	KockyLeitstand	1.0.3	3c3967d68793132399d981143b162c00988b5d9f5db0c83d4bb4ff85a2af8829	Leitstand	Ortung am Computer und Übersicht im Browser
 9	KockyHof	1.0.0	b251498f8b5f2262fbc522f6c0b5032dac78c5b05a1a3f21bb73dd556db16d0b	Pausenraum und Tor	Hütte für die Arbeiter und Einfahrt vor der Garage
 8	KockyAdmin	1.11.2	b1c52bcd821fb8344f3e0a183158e39223ec72d705e8712cea5aeceb42ecfaa2	Admin	F8-Menü, nur für den Host
+manager	1.0.3
