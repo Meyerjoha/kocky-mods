@@ -8,10 +8,10 @@ Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weiter
 |---|---|---|
 | Cars | 1.27.0 | Autohaus, LKW, Anhänger, Bagger, Tuning |
 | Hallenkran | 1.5.0 | Kran durch die ganze Halle, für Produktion und Lager |
-| Bänder | 1.11.1 | Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren |
-| Deko | 1.19.1 | Möbel, Chefbüro, Neon, Kaffeemaschine |
+| Bänder | 1.11.2 | Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren |
+| Deko | 1.19.2 | Möbel, Chefbüro, Neon, Kaffeemaschine |
 | Wände und Böden | 1.1.0 | Muster und Farben, innen und außen getrennt |
-| Roboter | 1.0.2 | Saug-, Paletten- und Recycling-Roboter |
+| Roboter | 1.0.3 | Saug-, Paletten- und Recycling-Roboter |
 | Leitstand | 1.0.3 | Ortung am Computer und Übersicht im Browser |
 | Pausenraum und Tor | 1.0.1 | Hütte für die Arbeiter und Einfahrt vor der Garage |
 | Admin | 1.12.0 | F8-Menü, nur für den Host |
