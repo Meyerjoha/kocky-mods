@@ -14,7 +14,7 @@ Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weiter
 | Roboter | 1.0.5 | Saug-, Paletten- und Recycling-Roboter |
 | Leitstand | 1.0.3 | Ortung am Computer und Übersicht im Browser |
 | Pausenraum und Tor | 1.0.1 | Hütte für die Arbeiter und Einfahrt vor der Garage |
-| Kleidung | 1.0.0 | Sechs Arbeitsoutfits in der Umkleide |
+| Kleidung | 1.1.0 | Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide |
 | Admin | 1.12.0 | F8-Menü, nur für den Host |
 
 Vor jedem Start über den Manager werden die Spielstände gesichert.
