@@ -15,7 +15,7 @@ Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weiter
 | Leitstand | 1.0.3 | Ortung am Computer und Übersicht im Browser |
 | Pausenraum und Tor | 1.0.1 | Hütte für die Arbeiter und Einfahrt vor der Garage |
 | Schaufelradbagger | 1.3.0 | Gräbt am Stück und lädt den LKW, braucht Cars |
-| Tempo | 1.1.0 | Weniger Speicher, mehr Bilder pro Sekunde, F10 im Spiel |
+| Tempo | 1.2.0 | Weniger Speicher, mehr Bilder pro Sekunde, F10 im Spiel |
 | Kleidung | 1.1.0 | Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide |
 | Admin | 1.12.4 | F8-Menü, nur für den Host |
 
