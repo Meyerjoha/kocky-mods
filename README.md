@@ -18,7 +18,7 @@ Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weiter
 | Tanken | 1.0.0 | Alle Fahrzeuge brauchen Sprit, von der Tankstelle oder aus eigenem Fuel |
 | Tempo | 1.3.0 | Spart Arbeitsspeicher und Strom, F10 im Spiel |
 | Kleidung | 2.0.1 | Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide |
-| Admin | 1.13.0 | F8-Menü, nur für den Host |
+| Admin | 1.13.1 | F8-Menü, nur für den Host |
 
 Vor jedem Start über den Manager werden die Spielstände gesichert.
 
