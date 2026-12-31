@@ -16,7 +16,7 @@ Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weiter
 | Pausenraum und Tor | 1.0.1 | Hütte für die Arbeiter und Einfahrt vor der Garage |
 | Schaufelradbagger | 1.4.0 | Gräbt am Stück und lädt den LKW, braucht Cars |
 | Tempo | 1.3.0 | Spart Arbeitsspeicher und Strom, F10 im Spiel |
-| Kleidung | 2.0.0 | Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide |
+| Kleidung | 2.0.1 | Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide |
 | Admin | 1.13.0 | F8-Menü, nur für den Host |
 
 Vor jedem Start über den Manager werden die Spielstände gesichert.
