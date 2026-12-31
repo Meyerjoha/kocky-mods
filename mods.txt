@@ -1,4 +1,4 @@
-1	KockyCars	1.30.4	4cc085f87c07be678f9a5d7f9ca2ff86cc6dcdde8ce4c679c2ad1cef87bff928	Cars	Autohaus, LKW, Anhänger, Bagger, Tuning
+1	KockyCars	1.30.5	2f9a9de7f32763b5e5fc38459ebd68afacba40f07f8b013f83d9489e6bd58caa	Cars	Autohaus, LKW, Anhänger, Bagger, Tuning
 2	KockyKran	1.6.0	a6483d0224c67a9a9dbcca0d150680d72833c6b32e54fe1551aad42c84b9ff18	Hallenkran	Kran durch die ganze Halle, für Produktion und Lager
 3	KockyBelts	1.11.5	e6d19c33365bc7cfdcdf0aee270b843e4f63947f8dd452fa091dfe6c56df34af	Bänder	Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren
 4	KockyDeko	1.20.3	efbd38d39823c7d1db742d024d53bb25f0552f293e4b2c05585052628175fe71	Deko	Möbel, Chefbüro, Neon, Kaffeemaschine
@@ -6,9 +6,9 @@
 6	KockyRobots	1.0.6	f053687e264426090e806717c2aac511e36329b77de4e34fb638336777057c88	Roboter	Saug-, Paletten- und Recycling-Roboter
 7	KockyLeitstand	1.0.3	3c3967d68793132399d981143b162c00988b5d9f5db0c83d4bb4ff85a2af8829	Leitstand	Ortung am Computer und Übersicht im Browser
 9	KockyHof	1.0.1	cfdaac0b86a01d7fa32a2b9cd26d7d2c95ae52c8c1147111f90dd665f514fa81	Pausenraum und Tor	Hütte für die Arbeiter und Einfahrt vor der Garage
-11	KockyRad	1.6.1	74b9275e5f46a83179cdf76acfcebf2a5408dc2030edd08df38907919fe08770	Schaufelradbagger	Gräbt am Stück und lädt den LKW, braucht Cars
+11	KockyRad	1.7.0	ef5cd621b97f85b440d0c5a7b9bf2b78203d13bad7727608abe5d162252fc1a6	Schaufelradbagger	Gräbt am Stück und lädt den LKW, braucht Cars
 13	KockyTank	1.1.0	332efd920a11aae6f1bf0d3e322364d9c4278816e9f68a0708409fe6c3fcd808	Tanken	Alle Fahrzeuge brauchen Sprit, von der Tankstelle oder aus eigenem Fuel
 12	KockyTempo	1.4.0	021564c25626318851fd929cbcef674121797fe23f0bb7b3f268420a1efd49a8	Tempo	Spart Arbeitsspeicher und Strom, F10 im Spiel
 10	KockyKleidung	2.0.1	3712c4246fb27ba103873edd2ea6d171f18458ccbff90f3818546b9636a8f66b	Kleidung	Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide
-8	KockyAdmin	1.13.1	f973ed561873e26bc1b26f3beea425ce5cec34f6a507e6f94c7c7323a2f1a664	Admin	F8-Menü, nur für den Host
+8	KockyAdmin	1.14.0	16a321dbd7da51059498b7704b82d1f8982d08d6a43e9e9d3360c321c0b47ea2	Admin	F8-Menü, nur für den Host
 manager	1.0.3
