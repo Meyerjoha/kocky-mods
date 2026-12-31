@@ -1,9 +1,9 @@
 1	KockyCars	1.28.9	9aebb21ef35e6c1e9e71ada30f293aa491f819eb2f66a741032b10048bc3d8bb	Cars	Autohaus, LKW, Anhänger, Bagger, Tuning
 2	KockyKran	1.5.0	f4b552769c2140670489ac5f4bc2415fa8c39c391c085d7962efe642c138cc55	Hallenkran	Kran durch die ganze Halle, für Produktion und Lager
-3	KockyBelts	1.11.4	56bccb7943ff909c7fc14be0e5e52740d82f61b26e88350cac6a726b53182373	Bänder	Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren
-4	KockyDeko	1.20.1	954f8dc6b110402385eba34fb711d06c2064a3437395263dc3abd9f63522c84e	Deko	Möbel, Chefbüro, Neon, Kaffeemaschine
+3	KockyBelts	1.11.5	e6d19c33365bc7cfdcdf0aee270b843e4f63947f8dd452fa091dfe6c56df34af	Bänder	Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren
+4	KockyDeko	1.20.2	6ae7c13169719ea89fc437b0ba6dd85eb8aab6c4e5c952721f9afe649830fc55	Deko	Möbel, Chefbüro, Neon, Kaffeemaschine
 5	KockyWaende	1.1.0	3328ee4db084277fd402f564439d89ffb40cd63ac424677fd05822bc6b92c53c	Wände und Böden	Muster und Farben, innen und außen getrennt
-6	KockyRobots	1.0.5	f589000411cb9a346d00c25383463475495d0b3b1404860bc387102ce9560bbe	Roboter	Saug-, Paletten- und Recycling-Roboter
+6	KockyRobots	1.0.6	f053687e264426090e806717c2aac511e36329b77de4e34fb638336777057c88	Roboter	Saug-, Paletten- und Recycling-Roboter
 7	KockyLeitstand	1.0.3	3c3967d68793132399d981143b162c00988b5d9f5db0c83d4bb4ff85a2af8829	Leitstand	Ortung am Computer und Übersicht im Browser
 9	KockyHof	1.0.1	cfdaac0b86a01d7fa32a2b9cd26d7d2c95ae52c8c1147111f90dd665f514fa81	Pausenraum und Tor	Hütte für die Arbeiter und Einfahrt vor der Garage
 10	KockyKleidung	1.1.0	823eaf0e56165a139685a3335c7ee271a722a81bd7f79af4433f887b37654015	Kleidung	Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide
