@@ -8,7 +8,7 @@
 9	KockyHof	1.0.1	cfdaac0b86a01d7fa32a2b9cd26d7d2c95ae52c8c1147111f90dd665f514fa81	Pausenraum und Tor	Hütte für die Arbeiter und Einfahrt vor der Garage
 11	KockyRad	1.7.0	ef5cd621b97f85b440d0c5a7b9bf2b78203d13bad7727608abe5d162252fc1a6	Schaufelradbagger	Gräbt am Stück und lädt den LKW, braucht Cars
 13	KockyTank	1.1.0	332efd920a11aae6f1bf0d3e322364d9c4278816e9f68a0708409fe6c3fcd808	Tanken	Alle Fahrzeuge brauchen Sprit, von der Tankstelle oder aus eigenem Fuel
-12	KockyTempo	1.4.0	021564c25626318851fd929cbcef674121797fe23f0bb7b3f268420a1efd49a8	Tempo	Spart Arbeitsspeicher und Strom, F10 im Spiel
+12	KockyTempo	1.4.1	5b5e2aeba3284d2bd93ad63f50d3dab4b5ce0502cdf668c8dad0c32e30284c2b	Tempo	Spart Arbeitsspeicher und Strom, F10 im Spiel
 10	KockyKleidung	2.0.1	3712c4246fb27ba103873edd2ea6d171f18458ccbff90f3818546b9636a8f66b	Kleidung	Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide
 8	KockyAdmin	1.14.0	16a321dbd7da51059498b7704b82d1f8982d08d6a43e9e9d3360c321c0b47ea2	Admin	F8-Menü, nur für den Host
 manager	1.0.3
