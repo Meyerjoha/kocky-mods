@@ -6,7 +6,7 @@
 6	KockyRobots	1.0.6	f053687e264426090e806717c2aac511e36329b77de4e34fb638336777057c88	Roboter	Saug-, Paletten- und Recycling-Roboter
 7	KockyLeitstand	1.0.3	3c3967d68793132399d981143b162c00988b5d9f5db0c83d4bb4ff85a2af8829	Leitstand	Ortung am Computer und Übersicht im Browser
 9	KockyHof	1.0.1	cfdaac0b86a01d7fa32a2b9cd26d7d2c95ae52c8c1147111f90dd665f514fa81	Pausenraum und Tor	Hütte für die Arbeiter und Einfahrt vor der Garage
-11	KockyRad	1.2.0	8b32e31144ddc75970fccb58940042d46dbde4151fefcf4aaffd99fece84b082	Schaufelradbagger	Gräbt am Stück und lädt den LKW, braucht Cars
+11	KockyRad	1.2.1	409ebf833fac741d65acb6c9fb99586b8547d181920eb83a4ca0b755cda2ebfd	Schaufelradbagger	Gräbt am Stück und lädt den LKW, braucht Cars
 12	KockyTempo	1.1.0	f80c92ff2ee9a47e441cb8f5072e4931324ff207a1a0492c0a47be8aecd600bd	Tempo	Weniger Speicher, mehr Bilder pro Sekunde, F10 im Spiel
 10	KockyKleidung	1.1.0	823eaf0e56165a139685a3335c7ee271a722a81bd7f79af4433f887b37654015	Kleidung	Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide
 8	KockyAdmin	1.12.4	a27049e15eff0fbeda7e78b3f9fea32e9d8b9cdf2d639aab53bc7ba73d9f5517	Admin	F8-Menü, nur für den Host
