@@ -7,5 +7,5 @@
 7	KockyLeitstand	1.0.3	3c3967d68793132399d981143b162c00988b5d9f5db0c83d4bb4ff85a2af8829	Leitstand	Ortung am Computer und Übersicht im Browser
 9	KockyHof	1.0.1	cfdaac0b86a01d7fa32a2b9cd26d7d2c95ae52c8c1147111f90dd665f514fa81	Pausenraum und Tor	Hütte für die Arbeiter und Einfahrt vor der Garage
 10	KockyKleidung	1.1.0	823eaf0e56165a139685a3335c7ee271a722a81bd7f79af4433f887b37654015	Kleidung	Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide
-8	KockyAdmin	1.12.0	5a2063429230ac52a2ec71639c1476c4d28e9d64d0e3782230e8c7d5bb903074	Admin	F8-Menü, nur für den Host
+8	KockyAdmin	1.12.1	8ecb23e7d914a360e80ebe5c86f51ab4293f02a98fee9df99ca7f6471a88c701	Admin	F8-Menü, nur für den Host
 manager	1.0.3
