@@ -6,7 +6,7 @@ Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weiter
 
 | Mod | Version | Was sie macht |
 |---|---|---|
-| Cars | 1.30.3 | Autohaus, LKW, Anhänger, Bagger, Tuning |
+| Cars | 1.30.4 | Autohaus, LKW, Anhänger, Bagger, Tuning |
 | Hallenkran | 1.6.0 | Kran durch die ganze Halle, für Produktion und Lager |
 | Bänder | 1.11.5 | Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren |
 | Deko | 1.20.3 | Möbel, Chefbüro, Neon, Kaffeemaschine |
@@ -14,7 +14,7 @@ Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weiter
 | Roboter | 1.0.6 | Saug-, Paletten- und Recycling-Roboter |
 | Leitstand | 1.0.3 | Ortung am Computer und Übersicht im Browser |
 | Pausenraum und Tor | 1.0.1 | Hütte für die Arbeiter und Einfahrt vor der Garage |
-| Schaufelradbagger | 1.5.0 | Gräbt am Stück und lädt den LKW, braucht Cars |
+| Schaufelradbagger | 1.6.0 | Gräbt am Stück und lädt den LKW, braucht Cars |
 | Tanken | 1.0.0 | Alle Fahrzeuge brauchen Sprit, von der Tankstelle oder aus eigenem Fuel |
 | Tempo | 1.3.0 | Spart Arbeitsspeicher und Strom, F10 im Spiel |
 | Kleidung | 2.0.1 | Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide |
