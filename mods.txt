@@ -9,5 +9,5 @@
 11	KockyRad	1.4.0	3e97fa6000ac047983f8b4c43b1bdaa4cab9834720afc1986c4609227b47b5e7	Schaufelradbagger	Gräbt am Stück und lädt den LKW, braucht Cars
 12	KockyTempo	1.3.0	62c4149ff72f715e7dd1f7f7bd526cc35f6538c1b81d85aee8f5a3389e1717bb	Tempo	Spart Arbeitsspeicher und Strom, F10 im Spiel
 10	KockyKleidung	2.0.0	0c4646eefe8d17f274292b05109ec4c6b92162c890db836c90cd1f83a764a448	Kleidung	Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide
-8	KockyAdmin	1.12.4	a27049e15eff0fbeda7e78b3f9fea32e9d8b9cdf2d639aab53bc7ba73d9f5517	Admin	F8-Menü, nur für den Host
+8	KockyAdmin	1.13.0	ed66e57f74669ce739eac9ae9ec2d41d8cd78f7eac34ef9716b0e813f94b8c63	Admin	F8-Menü, nur für den Host
 manager	1.0.3
