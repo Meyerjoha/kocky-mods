@@ -6,7 +6,7 @@ Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weiter
 
 | Mod | Version | Was sie macht |
 |---|---|---|
-| Cars | 1.28.7 | Autohaus, LKW, Anhänger, Bagger, Tuning |
+| Cars | 1.28.8 | Autohaus, LKW, Anhänger, Bagger, Tuning |
 | Hallenkran | 1.5.0 | Kran durch die ganze Halle, für Produktion und Lager |
 | Bänder | 1.11.4 | Schnellbänder, Weichen, Turbo-Ausgabe, Bauplan kopieren |
 | Deko | 1.20.1 | Möbel, Chefbüro, Neon, Kaffeemaschine |
@@ -15,7 +15,7 @@ Windows warnt beim ersten Start, weil das Programm nicht signiert ist: „Weiter
 | Leitstand | 1.0.3 | Ortung am Computer und Übersicht im Browser |
 | Pausenraum und Tor | 1.0.1 | Hütte für die Arbeiter und Einfahrt vor der Garage |
 | Kleidung | 1.1.0 | Sieben Outfits, vom Blaumann bis zum Anzug, in der Umkleide |
-| Admin | 1.12.1 | F8-Menü, nur für den Host |
+| Admin | 1.12.2 | F8-Menü, nur für den Host |
 
 Vor jedem Start über den Manager werden die Spielstände gesichert.
 
